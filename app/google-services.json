@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985731844880",
+    "project_id": "vision-track-5693d",
+    "storage_bucket": "vision-track-5693d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985731844880:android:3e152b53d48992caa8b395",
+        "android_client_info": {
+          "package_name": "com.visiontrack.campusconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6NR4mH5RHyOolnJ_V_KkN8xhbkm9Oi3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

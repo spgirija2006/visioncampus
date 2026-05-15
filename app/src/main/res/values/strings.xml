@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Vision Track</string>
+    <string name="title_dashboard">Vision Track - Campus Connect</string>
+    <string name="academic_module">Academic Module</string>
+    <string name="placement_module">Placement Module</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="name_hint">Full Name</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="have_account">Already have an account? Login</string>
+</resources>
